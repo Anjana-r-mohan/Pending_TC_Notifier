@@ -1,308 +1,262 @@
-Pending Test Cases (>72 hrs)
+Unreviewed test cases older than 72 hours
 
-Project: Gzdr (Gzdr)
-Total Test Cases: 479
---------------------------------------------------
-Author: Ramana
-  • Outlet (Add/Edit) - 2 test case(s)
-  • What's App invoicing - 2 test case(s)
-  • Verify Phone/Duplicate Outlet - 1 test case(s)
-
-Author: syed
-  • Scheme - 1 test case(s)
-  • Claims - 2 test case(s)
-  • Reports - 1 test case(s)
-  • EOD - 1 test case(s)
-  • Generic Form - 1 test case(s)
-  • Outlet (Add/Edit) - 3 test case(s)
-  • Primary Order - 1 test case(s)
-
-Author: Dhanush
-  • Order - 1 test case(s)
-  • Van Sale - 2 test case(s)
-  • Special Order - 8 test case(s)
-  • Forms(All types) - 1 test case(s)
-
-Author: Arun
-  • Setting showreturnsingrn - 2 test case(s)
-  • Tertiary Sales - 2 test case(s)
-  • Generic Form - 2 test case(s)
-
-Author: Raja Lakshmi
-  • Sale - 1 test case(s)
-  • Order - 3 test case(s)
-  • Reportee View - 1 test case(s)
-  • Claims - 1 test case(s)
-  • User - 2 test case(s)
-  • Discount - 1 test case(s)
-  • Scheme - 1 test case(s)
-  • Skunits(Add/Edit) - 1 test case(s)
-  • SKU visibility - 2 test case(s)
-  • Image Deduplication - 15 test case(s)
-  • Read geo location - 1 test case(s)
-  • Beat Jump - 1 test case(s)
-  • Stock at outlet - 1 test case(s)
-  • Reports - 2 test case(s)
-  • Leave Mgmt - 1 test case(s)
-  • Order On Phone - 1 test case(s)
-  • Attendance  - 1 test case(s)
-  • Outlet (Add/Edit) - 2 test case(s)
-  • Generic Form - 1 test case(s)
-  • Collections - 3 test case(s)
-  • Trainer Module - 22 test case(s)
-  • Edit Order From Manager - 3 test case(s)
-  • Verify Phone/Duplicate Outlet - 1 test case(s)
-
-Author: Neha 
-  • Business Unit - 12 test case(s)
-  • Task Module - 4 test case(s)
-  • Bid Requests - 2 test case(s)
-  • Tour Program - 3 test case(s)
-
-Author: Lokesh
-  • Loadsheet - 19 test case(s)
-  • Secondary Order - 12 test case(s)
-  • Beat Jump - 35 test case(s)
-  • Suggested Order - 27 test case(s)
-  • Primary Order - 10 test case(s)
-
-Author: parshva
-  • Scheme Nudge - Whatsapp - 9 test case(s)
-  • Attendance  - 6 test case(s)
-  • EOD - 2 test case(s)
-
-Author: Anjana
-  • Claims - 20 test case(s)
-  • Van Sale - 5 test case(s)
-  • No of payees - changes in payee module - 52 test case(s)
-  • Zero collection screen - 14 test case(s)
-  • Collections - 26 test case(s)
-  • New collection flow - 1 - 39 test case(s)
-
-Author: Ankitha
-  • Tour Program - 1 test case(s)
-  • Outlet (Add/Edit) - 2 test case(s)
-  • Shift Module - 2 test case(s)
-
-Author: Saurabh
-  • Order - 4 test case(s)
-  • Sale - 1 test case(s)
-  • Scheme - 6 test case(s)
-  • Claims - 9 test case(s)
-  • User - 2 test case(s)
-  • Van Sale - 2 test case(s)
-  • Beat jump - 3 test case(s)
-  • Read geo location - 5 test case(s)
-  • Pricing Module - 1 test case(s)
-  • OrderFullfimment - 1 test case(s)
-  • loadout approval - 2 test case(s)
-  • Sale returns - 1 test case(s)
-  • Leave Mgmt - 2 test case(s)
-  • PJP - 5 test case(s)
-  • Tour Program - 1 test case(s)
-  • Secondary Order - 3 test case(s)
-  • Asset Management - 2 test case(s)
-  • Outlet (Add/Edit) - 19 test case(s)
-  • Collections - 2 test case(s)
-  • Offlocation orders - 2 test case(s)
-  • Login Module - 2 test case(s)
-  • End of Day - 1 test case(s)
-
-Project: Retailer Platform (VQE5)
+Project: BizomwebAll (VQE5)
 Total Test Cases: 1446
---------------------------------------------------
-Author: Ramana
-  • Distributor - 11 test case(s)
-  • Org Hierarichy - 8 test case(s)
-  • Outlets - 1 test case(s)
-  • Login Module - 1 test case(s)
+------------------------------------------------------------
+| Author          | Module Name                                   | Count |
+------------------------------------------------------------
+| Ramana          | Distributor                                   |    11 |
+|                 | Org Hierarichy                                |     8 |
+|                 | Outlets                                       |     1 |
+|                 | Login Module                                  |     1 |
+| maneesha        | Area transfer                                 |    19 |
+| Raghavi         | Merge Order                                   |    13 |
+|                 | Sale return Multilevel approval based on the reasons |    16 |
+|                 | MOQ (For Primary orders only)                 |     9 |
+| Raja Lakshmi    | SKU Sale Forms                                |     1 |
+|                 | Scheme                                        |     1 |
+|                 | Skunits(Add/Edit)                             |     1 |
+|                 | PJP / Beat                                    |     2 |
+|                 | Collection                                    |     1 |
+|                 | PR1-T6947_Multi_Select_Outlets_Tasks          |    12 |
+|                 | OrderFullfimment                              |     1 |
+|                 | Credit / Debit note                           |     1 |
+|                 | Generic Forms                                 |     4 |
+|                 | PaymentModeScheme                             |    43 |
+|                 | Taxation / E- way bill / E-Invoice            |     1 |
+|                 | PR1-T5548_Sadafco_Option to Hide_Collection   |     1 |
+|                 | Complaint                                     |     1 |
+|                 | PrimarySelfCollection                         |    56 |
+|                 | Outlet (Add/Edit)                             |     4 |
+|                 | Claims                                        |     3 |
+|                 | Influencer                                    |     2 |
+|                 | Non transactional warehouse                   |     2 |
+|                 | Activity Forms                                |     6 |
+|                 | Outlets                                       |     1 |
+|                 | Serialization                                 |    50 |
+|                 | Primary&Secondary Sale Return                 |     1 |
+|                 | Payee                                         |     1 |
+|                 | Trainer Module                                |     1 |
+|                 | Attendance/Attendance Approval                |     3 |
+|                 | Defect_TestCases                              |     2 |
+| Neha            | Forms-Customfields                            |    49 |
+|                 | Business Unit                                 |    14 |
+|                 | Werehouse/ Distributor                        |    20 |
+|                 | Laravel-Damageclaim                           |    14 |
+|                 | Shift Module                                  |    23 |
+|                 | Holidays                                      |    11 |
+|                 | Credit / Debit note                           |    44 |
+|                 | Task Module                                   |    14 |
+|                 | Tour Program                                  |    13 |
+|                 | Menus                                         |    12 |
+|                 | App call sequence                             |    16 |
+|                 | Distributor Transfer                          |    19 |
+|                 | Collaterals                                   |     1 |
+|                 | PresentTypes                                  |    11 |
+|                 | BID Management                                |    58 |
+| Kishore         | Primary Sale Return                           |     8 |
+|                 | Mandate Scheme                                |     7 |
+| Lokesh          | Sale                                          |    12 |
+|                 | SKU - Design type SKUs                        |     5 |
+|                 | Primary Order                                 |    43 |
+| Saurabh         | Sale                                          |     1 |
+|                 | Discount                                      |    11 |
+|                 | Scheme                                        |     9 |
+|                 | Skunits(Add/Edit)                             |     1 |
+|                 | PJP / Beat                                    |     9 |
+|                 | Batch                                         |     1 |
+|                 | MCP- Shell                                    |     3 |
+|                 | Secondary Order                               |     7 |
+|                 | Outlet (Add/Edit)                             |     8 |
+|                 | Primary GRN                                   |     1 |
+|                 | Scheme Reversal                               |     1 |
+|                 | Settings                                      |     8 |
+|                 | Formdefinitions                               |     2 |
+|                 | Claims                                        |     1 |
+|                 | Van Sale                                      |     1 |
+|                 | Werehouse/ Distributor                        |     2 |
+|                 | Outlets                                       |     6 |
+|                 | AD_PJP                                        |    27 |
+|                 | Custom field added to all forms               |    24 |
+|                 | Select distributor filter in pjp/update screen |    15 |
+|                 | Retailer App                                  |     1 |
+|                 | Sale Return Without Invoice                   |     1 |
+|                 | Salesreturn                                   |    13 |
+|                 | BIWS                                          |     9 |
+|                 | Payee                                         |     8 |
+|                 | Login Module                                  |     1 |
+|                 | Inventory                                     |     2 |
+|                 | Primary Order                                 |     1 |
+|                 | Attendance/Attendance Approval                |     1 |
+| syed            | Werehouse/ Distributor                        |     2 |
+|                 | Non transactional warehouse                   |     2 |
+|                 | Outlet (Add/Edit)                             |     1 |
+| Dhanush         | Sale                                          |     1 |
+|                 | Van Sale                                      |     1 |
+|                 | AssignTask                                    |     1 |
+|                 | SKU visibility                                |     1 |
+|                 | Taxation / E- way bill / E-Invoice            |     2 |
+|                 | Collection                                    |     1 |
+|                 | sanity testing                                |     6 |
+|                 | Forms(All types)                              |     1 |
+| Siddhant        | App                                           |     7 |
+|                 | Web                                           |    10 |
+|                 | Incentive Module - Laravel                    |    10 |
+|                 | Outlet Contact Types - Laravel                |     8 |
+| null            | App                                           |     8 |
+|                 | UserList_Dropdown                             |     1 |
+|                 | WebTestCases                                  |     6 |
+|                 | Configuration                                 |     8 |
+|                 | VerifyErpSystemField                          |     6 |
+|                 | CreateNewErpSystem                            |     8 |
+|                 | SecondarySaleReturn                           |     3 |
+|                 | PrimarySaleReturn                             |     2 |
+|                 | UploadPercentage_MDM                          |     1 |
+|                 | MDM                                           |    14 |
+|                 | Primary Sale Return                           |     2 |
+|                 | Secondary Sale Return                         |     2 |
+|                 | OutletErpSystem                               |     8 |
+|                 | ApprovalConfigurations_BeatOutlet             |     1 |
+|                 | Settings                                      |    12 |
+|                 | order summary screen roundoff                 |     1 |
+|                 | OrderAndSaleTab                               |    10 |
+|                 | mdmoutletlevelcredit                          |     3 |
+|                 | MDM Permission Access                         |     3 |
+|                 | api outletlevel                               |     5 |
+|                 | outletcreditlevel (UI)                        |     7 |
+|                 | Add Configuration                             |     3 |
+|                 | Outlets                                       |     2 |
+|                 | PR_4537                                       |     4 |
+|                 | ConfigureReasons                              |     2 |
+|                 | Merge Order                                   |     1 |
+|                 | PR_4535                                       |     2 |
+|                 | Web                                           |     6 |
+|                 | API                                           |     5 |
+|                 | Warehouse_ErpSystem                           |     5 |
+|                 | ConfigureApprovalSequence                     |     2 |
+|                 | Orderfulfillment                              |     3 |
+| Arun            | Edit Price of SKU                             |    18 |
+|                 | AssignDiscountCategory                        |     1 |
+|                 | Primary Sale Return                           |     4 |
+|                 | Settings                                      |    10 |
+|                 | Outlets                                       |     3 |
+| parshva         | [Castrol] Pincode 6 digit validation on web outlet add/edit |     1 |
+|                 | {Castrol} Outlet master additional fields required (First Name Middle Name Last Name) |     1 |
+|                 | Collaterals                                   |     1 |
+| Anjana          | Option to filter Online and Pending for Approval transactions in depowiseCollections screen  |    14 |
+|                 | incentive targets- MDM                        |    28 |
+|                 | Editapproval for Outlet                       |     1 |
+|                 | Setting to make attachment view mandatory or non-mandatory |    14 |
+|                 | collection flow- new                          |    40 |
+|                 | inactive user- approval sequence              |    29 |
+|                 | Primaryselfcollection - edit                  |    18 |
+|                 | Collection Invoice- Auto Print                |    12 |
+|                 | VM enrollment & Approval                      |    84 |
+|                 | mdm support -collateral- enable sequenece.    |    23 |
+|                 | Fraction limit                                |    16 |
+|                 | Beat Area Mapping                             |    20 |
+|                 | Edit approval for Distributor entity          |     1 |
+|                 | Addition of fields in the payee form          |    26 |
+|                 | Auto Approval for POS Based Collections while Manual approval for Net Banking Collections |    10 |
+| Ankitha         | Forms-Customfields                            |     1 |
+|                 | Salesreturn Report                            |     1 |
+|                 | Outlet colour coding                          |     1 |
+|                 | Generic Forms                                 |     1 |
+|                 | Tour Program                                  |     3 |
+|                 | payments                                      |     3 |
+|                 | Outlet (Add/Edit)                             |     6 |
+|                 | BIWS                                          |     2 |
+|                 | Outlets                                       |     3 |
+|                 | Attendance/Attendance Approval                |     1 |
+------------------------------------------------------------
 
-Author: maneesha
-  • Area transfer - 19 test case(s)
-
-Author: Raghavi
-  • Merge Order - 13 test case(s)
-  • Sale return Multilevel approval based on the reasons - 16 test case(s)
-  • MOQ (For Primary orders only) - 9 test case(s)
-
-Author: Raja Lakshmi
-  • SKU Sale Forms - 1 test case(s)
-  • Scheme - 1 test case(s)
-  • Skunits(Add/Edit) - 1 test case(s)
-  • PJP / Beat - 2 test case(s)
-  • Collection  - 1 test case(s)
-  • PR1-T6947_Multi_Select_Outlets_Tasks - 12 test case(s)
-  • OrderFullfimment - 1 test case(s)
-  • Credit / Debit note - 1 test case(s)
-  • Generic Forms - 4 test case(s)
-  • PaymentModeScheme - 43 test case(s)
-  • Taxation / E- way bill / E-Invoice - 1 test case(s)
-  • PR1-T5548_Sadafco_Option to Hide_Collection - 1 test case(s)
-  • Complaint - 1 test case(s)
-  • PrimarySelfCollection - 56 test case(s)
-  • Outlet (Add/Edit) - 4 test case(s)
-  • Claims - 3 test case(s)
-  • Influencer - 2 test case(s)
-  • Non transactional warehouse - 2 test case(s)
-  • Activity Forms - 6 test case(s)
-  • Outlets - 1 test case(s)
-  • Serialization - 50 test case(s)
-  • Primary&Secondary Sale Return - 1 test case(s)
-  • Payee - 1 test case(s)
-  • Trainer Module - 1 test case(s)
-  • Attendance/Attendance Approval - 3 test case(s)
-  • Defect_TestCases - 2 test case(s)
-
-Author: Neha 
-  • Forms-Customfields - 49 test case(s)
-  • Business Unit - 14 test case(s)
-  • Werehouse/ Distributor - 20 test case(s)
-  • Laravel-Damageclaim - 14 test case(s)
-  • Shift Module - 23 test case(s)
-  • Holidays - 11 test case(s)
-  • Credit / Debit note - 44 test case(s)
-  • Task Module - 14 test case(s)
-  • Tour Program - 13 test case(s)
-  • Menus - 12 test case(s)
-  • App call sequence - 16 test case(s)
-  • Distributor Transfer - 19 test case(s)
-  • Collaterals - 1 test case(s)
-  • PresentTypes - 11 test case(s)
-  • BID Management - 58 test case(s)
-
-Author: Kishore
-  • Primary Sale Return - 8 test case(s)
-  • Mandate Scheme - 7 test case(s)
-
-Author: Lokesh
-  • Sale - 12 test case(s)
-  • SKU - Design type SKUs - 5 test case(s)
-  • Primary Order - 43 test case(s)
-
-Author: Saurabh
-  • Sale - 1 test case(s)
-  • Discount - 11 test case(s)
-  • Scheme - 9 test case(s)
-  • Skunits(Add/Edit) - 1 test case(s)
-  • PJP / Beat - 9 test case(s)
-  • Batch - 1 test case(s)
-  • MCP- Shell - 3 test case(s)
-  • Secondary Order - 7 test case(s)
-  • Outlet (Add/Edit) - 8 test case(s)
-  • Primary GRN - 1 test case(s)
-  • Scheme Reversal - 1 test case(s)
-  • Settings - 8 test case(s)
-  • Formdefinitions - 2 test case(s)
-  • Claims - 1 test case(s)
-  • Van Sale - 1 test case(s)
-  • Werehouse/ Distributor - 2 test case(s)
-  • Outlets - 6 test case(s)
-  • AD_PJP - 27 test case(s)
-  • Custom field added to all forms - 24 test case(s)
-  • Select distributor filter in pjp/update screen - 15 test case(s)
-  • Retailer App - 1 test case(s)
-  • Sale Return Without Invoice - 1 test case(s)
-  • Salesreturn - 13 test case(s)
-  • BIWS - 9 test case(s)
-  • Payee - 8 test case(s)
-  • Login Module - 1 test case(s)
-  • Inventory - 2 test case(s)
-  • Primary Order - 1 test case(s)
-  • Attendance/Attendance Approval - 1 test case(s)
-
-Author: syed
-  • Werehouse/ Distributor - 2 test case(s)
-  • Non transactional warehouse - 2 test case(s)
-  • Outlet (Add/Edit) - 1 test case(s)
-
-Author: Dhanush
-  • Sale - 1 test case(s)
-  • Van Sale - 1 test case(s)
-  • AssignTask - 1 test case(s)
-  • SKU visibility - 1 test case(s)
-  • Taxation / E- way bill / E-Invoice - 2 test case(s)
-  • Collection  - 1 test case(s)
-  • sanity testing - 6 test case(s)
-  • Forms(All types) - 1 test case(s)
-
-Author: Siddhant
-  • App - 7 test case(s)
-  • Web - 10 test case(s)
-  • Incentive Module - Laravel - 10 test case(s)
-  • Outlet Contact Types - Laravel - 8 test case(s)
-
-Author: null
-  • App - 8 test case(s)
-  • UserList_Dropdown - 1 test case(s)
-  • WebTestCases - 6 test case(s)
-  • Configuration - 8 test case(s)
-  • VerifyErpSystemField - 6 test case(s)
-  • CreateNewErpSystem - 8 test case(s)
-  • SecondarySaleReturn - 3 test case(s)
-  • PrimarySaleReturn - 2 test case(s)
-  • UploadPercentage_MDM - 1 test case(s)
-  • MDM - 14 test case(s)
-  • Primary Sale Return - 2 test case(s)
-  • Secondary Sale Return - 2 test case(s)
-  • OutletErpSystem - 8 test case(s)
-  • ApprovalConfigurations_BeatOutlet - 1 test case(s)
-  • Settings - 12 test case(s)
-  • order summary screen roundoff - 1 test case(s)
-  • OrderAndSaleTab - 10 test case(s)
-  • mdmoutletlevelcredit  - 3 test case(s)
-  • MDM Permission Access - 3 test case(s)
-  • api outletlevel  - 5 test case(s)
-  • outletcreditlevel (UI) - 7 test case(s)
-  • Add Configuration - 3 test case(s)
-  • Outlets - 2 test case(s)
-  • PR_4537 - 4 test case(s)
-  • ConfigureReasons - 2 test case(s)
-  • Merge Order - 1 test case(s)
-  • PR_4535 - 2 test case(s)
-  • Web - 6 test case(s)
-  • API - 5 test case(s)
-  • Warehouse_ErpSystem - 5 test case(s)
-  • ConfigureApprovalSequence - 2 test case(s)
-  • Orderfulfillment - 3 test case(s)
-
-Author: Arun
-  • Edit Price of SKU - 18 test case(s)
-  • AssignDiscountCategory - 1 test case(s)
-  • Primary Sale Return - 4 test case(s)
-  • Settings - 10 test case(s)
-  • Outlets - 3 test case(s)
-
-Author: parshva
-  • [Castrol] Pincode 6 digit validation on web outlet add/edit - 1 test case(s)
-  • {Castrol} Outlet master additional fields required (First Name Middle Name Last Name) - 1 test case(s)
-  • Collaterals - 1 test case(s)
-
-Author: Anjana
-  • Option to filter Online and Pending for Approval transactions in depowiseCollections screen  - 14 test case(s)
-  • incentive targets- MDM - 28 test case(s)
-  • Editapproval for Outlet - 1 test case(s)
-  • Setting to make attachment view mandatory or non-mandatory - 14 test case(s)
-  • collection flow- new - 40 test case(s)
-  • inactive user- approval sequence - 29 test case(s)
-  • Primaryselfcollection - edit - 18 test case(s)
-  • Collection Invoice- Auto Print - 12 test case(s)
-  • VM enrollment & Approval - 84 test case(s)
-  • mdm support -collateral- enable sequenece. - 23 test case(s)
-  • Fraction limit - 16 test case(s)
-  • Beat Area Mapping - 20 test case(s)
-  • Edit approval for Distributor entity - 1 test case(s)
-  • Addition of fields in the payee form - 26 test case(s)
-  • Auto Approval for POS Based Collections while Manual approval for Net Banking Collections - 10 test case(s)
-
-Author: Ankitha
-  • Forms-Customfields - 1 test case(s)
-  • Salesreturn Report - 1 test case(s)
-  • Outlet colour coding - 1 test case(s)
-  • Generic Forms - 1 test case(s)
-  • Tour Program - 3 test case(s)
-  • payments - 3 test case(s)
-  • Outlet (Add/Edit) - 6 test case(s)
-  • BIWS - 2 test case(s)
-  • Outlets - 3 test case(s)
-  • Attendance/Attendance Approval - 1 test case(s)
+Project: BizomAppAll (Gzdr)
+Total Test Cases: 479
+------------------------------------------------------------
+| Author          | Module Name                                   | Count |
+------------------------------------------------------------
+| Ramana          | Outlet (Add/Edit)                             |     2 |
+|                 | What's App invoicing                          |     2 |
+|                 | Verify Phone/Duplicate Outlet                 |     1 |
+| syed            | Scheme                                        |     1 |
+|                 | Claims                                        |     2 |
+|                 | Reports                                       |     1 |
+|                 | EOD                                           |     1 |
+|                 | Generic Form                                  |     1 |
+|                 | Outlet (Add/Edit)                             |     3 |
+|                 | Primary Order                                 |     1 |
+| Dhanush         | Order                                         |     1 |
+|                 | Van Sale                                      |     2 |
+|                 | Special Order                                 |     8 |
+|                 | Forms(All types)                              |     1 |
+| Arun            | Setting showreturnsingrn                      |     2 |
+|                 | Tertiary Sales                                |     2 |
+|                 | Generic Form                                  |     2 |
+| Raja Lakshmi    | Sale                                          |     1 |
+|                 | Order                                         |     3 |
+|                 | Reportee View                                 |     1 |
+|                 | Claims                                        |     1 |
+|                 | User                                          |     2 |
+|                 | Discount                                      |     1 |
+|                 | Scheme                                        |     1 |
+|                 | Skunits(Add/Edit)                             |     1 |
+|                 | SKU visibility                                |     2 |
+|                 | Image Deduplication                           |    15 |
+|                 | Read geo location                             |     1 |
+|                 | Beat Jump                                     |     1 |
+|                 | Stock at outlet                               |     1 |
+|                 | Reports                                       |     2 |
+|                 | Leave Mgmt                                    |     1 |
+|                 | Order On Phone                                |     1 |
+|                 | Attendance                                    |     1 |
+|                 | Outlet (Add/Edit)                             |     2 |
+|                 | Generic Form                                  |     1 |
+|                 | Collections                                   |     3 |
+|                 | Trainer Module                                |    22 |
+|                 | Edit Order From Manager                       |     3 |
+|                 | Verify Phone/Duplicate Outlet                 |     1 |
+| Neha            | Business Unit                                 |    12 |
+|                 | Task Module                                   |     4 |
+|                 | Bid Requests                                  |     2 |
+|                 | Tour Program                                  |     3 |
+| Lokesh          | Loadsheet                                     |    19 |
+|                 | Secondary Order                               |    12 |
+|                 | Beat Jump                                     |    35 |
+|                 | Suggested Order                               |    27 |
+|                 | Primary Order                                 |    10 |
+| parshva         | Scheme Nudge - Whatsapp                       |     9 |
+|                 | Attendance                                    |     6 |
+|                 | EOD                                           |     2 |
+| Anjana          | Claims                                        |    20 |
+|                 | Van Sale                                      |     5 |
+|                 | No of payees - changes in payee module        |    52 |
+|                 | Zero collection screen                        |    14 |
+|                 | Collections                                   |    26 |
+|                 | New collection flow - 1                       |    39 |
+| Ankitha         | Tour Program                                  |     1 |
+|                 | Outlet (Add/Edit)                             |     2 |
+|                 | Shift Module                                  |     2 |
+| Saurabh         | Order                                         |     4 |
+|                 | Sale                                          |     1 |
+|                 | Scheme                                        |     6 |
+|                 | Claims                                        |     9 |
+|                 | User                                          |     2 |
+|                 | Van Sale                                      |     2 |
+|                 | Beat jump                                     |     3 |
+|                 | Read geo location                             |     5 |
+|                 | Pricing Module                                |     1 |
+|                 | OrderFullfimment                              |     1 |
+|                 | loadout approval                              |     2 |
+|                 | Sale returns                                  |     1 |
+|                 | Leave Mgmt                                    |     2 |
+|                 | PJP                                           |     5 |
+|                 | Tour Program                                  |     1 |
+|                 | Secondary Order                               |     3 |
+|                 | Asset Management                              |     2 |
+|                 | Outlet (Add/Edit)                             |    19 |
+|                 | Collections                                   |     2 |
+|                 | Offlocation orders                            |     2 |
+|                 | Login Module                                  |     2 |
+|                 | End of Day                                    |     1 |
+------------------------------------------------------------
 

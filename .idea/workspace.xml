@@ -4,16 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="13a13149-df50-44d3-a29f-1c846e305fd4" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Api/Test/App.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/qatouch/TcReviwer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/Api/Test/AppTest.java" afterDir="false" />
+    <list default="true" id="13a13149-df50-44d3-a29f-1c846e305fd4" name="Changes" comment="MY first script">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PendingTestCasesReport.txt" beforeDir="false" afterPath="$PROJECT_DIR$/PendingTestCasesReport.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/qatouch/TcReviwer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/qatouch/TcReviwer.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,5 +54,9 @@
       <updated>1749025513479</updated>
     </task>
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="MY first script" />
+    <option name="LAST_COMMIT_MESSAGE" value="MY first script" />
   </component>
 </project>
